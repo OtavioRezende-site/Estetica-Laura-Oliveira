@@ -153,6 +153,15 @@ footer .btn:hover{box-shadow:3px 3px 0 var(--coral)}
  .num:first-child{border-top:0}
  .video-faixa{height:260px}
 }
+/* correcao 17/12 noite: grade como funciona sem corte no mobile */
+html,body{overflow-x:clip}
+@media(max-width:920px){
+ .grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .celula{min-width:0;padding:1.4rem 1rem}
+ .celula .n{font-size:2.4rem}
+ .celula h3{font-size:.98rem;overflow-wrap:break-word;hyphens:auto}
+ .celula p{font-size:.88rem;overflow-wrap:break-word}
+}
 </style>
 </head>
 <body>
